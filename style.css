@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: gray;
+  height: 70vh;
+  animation: fadeUp 1s ease-out;
+}
+
+@media (max-width: 992px) {
+	.container h1, .container p{
+  font-size: 45px;
+}
+}
+
+@media (max-width: 768px) {
+	.container h1, .container p {
+		font-size: 35px;
+	}
+}
+
+@media (max-width: 576px) {
+	.container h1, .container p {
+		font-size: 20px;
+	}
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+
+  }
+  to {
+    
+  }
+}
+
